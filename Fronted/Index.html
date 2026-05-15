@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kommunal Ödəniş Sistemi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Kommunal Ödəniş Sistemi</h1>
+
+        <div class="form-box">
+
+            <input type="text" id="name" placeholder="Ad">
+            <input type="text" id="surname" placeholder="Soyad">
+            <input type="text" id="phone" placeholder="Telefon">
+
+            <button onclick="addUser()">Əlavə et</button>
+
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Ad</th>
+                    <th>Soyad</th>
+                    <th>Telefon</th>
+                </tr>
+            </thead>
+
+            <tbody id="userTable"></tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
